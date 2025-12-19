@@ -1,0 +1,36 @@
+/* GoFundRaise Color Variables */
+:root {
+  --gf-orange: #EF482C;
+  --gf-white: #ffffff;
+  --gf-black: #000000;
+  --gf-dark-grey: #333;
+  --gf-grey: #A6A6A6;
+  --gf-light-grey: #f8f8f8;
+  --gf-border-grey: #CECECE;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Inter', '-apple-system', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--gf-light-grey);
+  color: var(--gf-dark-grey);
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+}
